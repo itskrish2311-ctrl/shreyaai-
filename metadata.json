@@ -1,0 +1,7 @@
+{
+  "name": "Shreya AI",
+  "description": "Offline AI Receptionist and Intelligent Phone Assistant managing missed calls, AI conversations, summaries, and persistent memory.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
